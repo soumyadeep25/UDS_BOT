@@ -1,0 +1,21 @@
+{
+  "name": "uds_ai_bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/community": "^1.1.21",
+    "@langchain/core": "^1.1.29",
+    "@langchain/google-genai": "^2.1.23",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "langchain": "^0.1.37",
+    "zod": "^4.3.6"
+  }
+}
